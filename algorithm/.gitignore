@@ -1,0 +1,11 @@
+.venv/
+venv/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+generated/
+data/*.sqlite3
+data/*.tif
+data/*.tiff

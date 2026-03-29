@@ -1,0 +1,26 @@
+{
+  "obstacles": [
+    {
+      "type": "building",
+      "obstacle_id": "B001",
+      "footprint": [[117.0, 36.7], [117.001, 36.7], [117.001, 36.701], [117.0, 36.701]],
+      "base_elevation_m": 0.0,
+      "height_m": 50.0
+    },
+    {
+      "type": "tower",
+      "obstacle_id": "T001",
+      "center": [117.005, 36.700],
+      "tower_height_m": 80.0,
+      "base_elevation_m": 0.0,
+      "buffer_radius_m": 30.0
+    },
+    {
+      "type": "mountain",
+      "obstacle_id": "M001",
+      "footprint": [[116.990, 36.695], [117.010, 36.695], [117.010, 36.705], [116.990, 36.705]],
+      "z_min_m": 0.0,
+      "z_max_m": 300.0
+    }
+  ]
+}
